@@ -33,6 +33,23 @@ Untuk menjalankan program PHP, program disimpan dalam di C:\xampp\htdocs\htdocs 
 
    ![run 1 2](https://user-images.githubusercontent.com/62320758/84570232-46b2d680-adb6-11ea-86ce-867327fb1bba.PNG)
 
+### **Latihan 2**
+
+7. Buat form html
+
+   ![form html](https://user-images.githubusercontent.com/62320758/84580593-7c7dac80-ae02-11ea-9fb0-da92e6ccdd19.PNG)
+
+8. Lalu buat file php untuk menangani input data di form htm yang telah dibuat
+
+   ![formsmhs php](https://user-images.githubusercontent.com/62320758/84580615-adf67800-ae02-11ea-84ff-e8ae915880db.PNG)
+
+9. Untuk menjalankan program di browser tuliskan http://localhost/TEKWEB/latihan2/formmhs.html di web browser
+
+   ![formssssss](https://user-images.githubusercontent.com/62320758/84580675-3412be80-ae03-11ea-815c-45c1a89b449e.PNG)
+
+10. Setelah data dikirim maka akan muncul data-data tadi yang telah di input
+
+   ![formhs run](https://user-images.githubusercontent.com/62320758/84580696-67ede400-ae03-11ea-8504-92fd7d852406.PNG)
 
 
 
